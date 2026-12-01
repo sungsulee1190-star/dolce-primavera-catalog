@@ -3,6 +3,7 @@
   const $ = id => document.getElementById(id);
   const form = $('maker');
   const {roles,fields,validImage,validUrl} = DPDetails;
+  const directionFields = ['lookReference', 'setting', 'expression'];
   const photos = new Map();
   const report = message => { $('message').textContent = message; };
   const params = new URLSearchParams(location.search);
@@ -14,7 +15,7 @@
     form.elements.name.value = params.get('name') || '';
   }
   let db, saveTimer, reading = 0, restored = false;
-  const model = () => ({version:1, ...Object.fromEntries(fields.map(k=>[k,form.elements[k].value.trim()])), photos:[...photos.values()].map(p=>({...p}))});
+  const model = () => ({version:1, ...Object.fromEntries([...fields, ...directionFields].map(k=>[k,form.elements[k].value.trim()])), photos:[...photos.values()].map(p=>({...p}))});
   function autosave() {
     if (!restored) return;
     clearTimeout(saveTimer);
@@ -49,6 +50,9 @@
   }
   function load(input) {
     if (!input || input.version!==1 || !Array.isArray(input.photos) || fields.some(k=>typeof input[k]!=='string') || input.photos.some(p=>!p || !roles.includes(p.role)||typeof p.caption!=='string'||typeof p.url!=='string'||typeof p.image!=='string'||(p.image && !validImage(p.image)))) throw Error('이 생성기에서 저장한 작업 JSON을 선택하세요.');
+    for (const key of directionFields) {
+      form.elements[key].value = typeof input[key] === 'string' ? input[key] : '';
+    }
     fields.forEach(k=>{form.elements[k].value=input[k];});photos.clear();$('photos').replaceChildren();input.photos.forEach(p=>addPhoto(p.role,p));autosave();
   }
   function render(d) {
