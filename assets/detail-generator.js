@@ -2,14 +2,8 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const form = $('maker');
-  const roles = ['거래처·판매처 원본', '자체 제작 AI 착장', '출처 모델컷', '실물 상세컷'];
-  const fields = ['brand','name','color','sourceType','source','observed','scene','pairing','palette','shape','specs','pending'];
-  const required = fields.filter(key => !['specs','pending'].includes(key));
+  const {roles,fields,validImage,validUrl} = DPDetails;
   const photos = new Map();
-  const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
-  const validImage = url => /^data:image\/(jpeg|png|webp);base64,[a-z0-9+/=]+$/i.test(url);
-  const validUrl = value => { try { return ['https:', 'http:'].includes(new URL(value).protocol); } catch { return false; } };
-  const report = message => { $('message').textContent = message; };
   const params = new URLSearchParams(location.search);
   const source = params.get('source') || '';
   const draftKey = validUrl(source) ? 'product:' + source : 'last';
@@ -56,18 +50,10 @@
     if (!input || input.version!==1 || !Array.isArray(input.photos) || fields.some(k=>typeof input[k]!=='string') || input.photos.some(p=>!p || !roles.includes(p.role)||typeof p.caption!=='string'||typeof p.url!=='string'||typeof p.image!=='string'||(p.image && !validImage(p.image)))) throw Error('이 생성기에서 저장한 작업 JSON을 선택하세요.');
     fields.forEach(k=>{form.elements[k].value=input[k];});photos.clear();$('photos').replaceChildren();input.photos.forEach(p=>addPhoto(p.role,p));autosave();
   }
-  function validate(d){
-    if(reading)throw Error('사진을 읽고 있습니다. 잠시 뒤 다시 눌러 주세요.');
-    if(!form.reportValidity()||required.some(k=>!d[k])||!validUrl(d.source))throw Error('상품 원문과 착장 선정 기준을 모두 입력하세요.');
-    if(![roles[0],roles[1]].every(r=>d.photos.some(p=>p.role===r&&p.image)))throw Error('원본 사진과 자체 제작 착장 사진을 각각 한 장 이상 넣어 주세요.');
-    if(d.photos.some(p=>!validImage(p.image)||!p.caption||(p.url&&!validUrl(p.url))))throw Error('각 사진의 파일·설명·출처 주소를 확인하세요. 비어 있는 사진 행은 뺄 수 있습니다.');
-  }
-  function render(d){
-    validate(d);
-    const original=d.photos.find(p=>p.role===roles[0]),look=d.photos.find(p=>p.role===roles[1]);
-    const photo=p=>'<figure><img src="'+p.image+'" alt="'+esc(p.caption)+'"><figcaption><b>'+esc(p.role)+'</b> '+esc(p.caption)+(p.role!==roles[1]?' · <a href="'+esc(p.url||d.source)+'">출처</a>':'')+'</figcaption></figure>';
-    const sections=roles.map(role=>{const items=d.photos.filter(p=>p!==original&&p!==look&&p.role===role);return items.length?'<section><h2>'+esc(role)+'</h2><div class="pair">'+items.map(photo).join('')+'</div></section>':'';}).join('');
-    return '<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(d.name)+' · Dolce Primavera</title><style>*{box-sizing:border-box}body{max-width:960px;margin:auto;padding:clamp(14px,4vw,48px);background:#faf9f4;color:#25352c;font:16px/1.65 system-ui,sans-serif;word-break:keep-all}header{font:22px Georgia,serif}h1{font-size:clamp(30px,5vw,54px)}section{border-top:1px solid #ccd0c5;margin:22px 0;padding:18px 0}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}figure{margin:0}img{width:100%;display:block;aspect-ratio:3/4;object-fit:contain;background:#edece5}figcaption,small{font-size:13px}figcaption b{display:block}p{white-space:pre-line}a{color:#345940}</style><header>Dolce Primavera</header><small>'+esc(d.brand)+'</small><h1>'+esc(d.name)+'</h1><p>'+esc(d.observed)+'</p><div class="pair">'+photo(original)+photo(look)+'</div><section><h2>'+esc(d.scene)+'에 이렇게 입어요</h2><p>'+esc(d.color)+' · '+esc(d.pairing)+'</p><p>'+esc(d.palette)+'</p><p>'+esc(d.shape)+'</p></section>'+sections+(d.specs?'<section><h2>상품 정보</h2><p>'+esc(d.specs)+'</p></section>':'')+'<footer><a href="'+esc(d.source)+'">'+esc(d.sourceType)+'</a> · 내부 검토본'+(d.pending?'<p>'+esc(d.pending)+'</p>':'')+'</footer></html>';
+  function render(d) {
+    if (reading) throw Error('사진을 읽고 있습니다. 잠시 뒤 다시 눌러 주세요.');
+    if (!form.reportValidity()) throw Error('입력 항목을 확인하세요.');
+    return DPDetails.render(d);
   }
   function download(text,name,type){const url=URL.createObjectURL(new Blob([text],{type}));const a=document.createElement('a');a.href=url;a.download=name.replace(/[/\\:*?"<>|]/g,'_');a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);}
   function run(work){try{work();report('');}catch(e){report(e.message);}}
