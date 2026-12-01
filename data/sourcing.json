@@ -1,0 +1,1160 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-01T22:08:46.257Z",
+  "channels": {
+    "Laine": {
+      "status": "ok",
+      "checked_at": "2026-12-01T22:08:46.257Z",
+      "last_success": "2026-12-01T22:08:46.257Z",
+      "note": "공식 공개 목록을 확인했습니다.",
+      "new_count": 0,
+      "changed_count": 0
+    },
+    "Logan": {
+      "status": "ok",
+      "checked_at": "2026-12-01T22:08:46.257Z",
+      "last_success": "2026-12-01T22:08:46.257Z",
+      "note": "공식 공개 목록을 확인했습니다.",
+      "new_count": 0,
+      "changed_count": 0
+    }
+  },
+  "products": [
+    {
+      "id": "Laine:0Ax9516I1q0",
+      "brand": "Laine",
+      "name": "USA 기모 후드집업",
+      "url": "https://story.kakao.com/devain515/0Ax9516I1q0",
+      "posted_at": "2026-11-26T23:30:00+09:00",
+      "first_seen": "2026-12-01T22:03:47.053Z",
+      "updated_at": "2026-12-01T22:03:47.053Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:1POPJn5hzQ9",
+      "brand": "Laine",
+      "name": "USA 기모 후드집업",
+      "url": "https://story.kakao.com/devain515/1POPJn5hzQ9",
+      "posted_at": "2026-11-26T23:30:00+09:00",
+      "first_seen": "2026-12-01T22:03:47.053Z",
+      "updated_at": "2026-12-01T22:03:47.053Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:5703E54hzQ9",
+      "brand": "Laine",
+      "name": "USA 기모 후드티",
+      "url": "https://story.kakao.com/devain515/5703E54hzQ9",
+      "posted_at": "2026-11-26T23:30:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:cC41vi5I1q0",
+      "brand": "Laine",
+      "name": "USA 기모 후드티",
+      "url": "https://story.kakao.com/devain515/cC41vi5I1q0",
+      "posted_at": "2026-11-26T23:30:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:DKsTUU6i2RA",
+      "brand": "Laine",
+      "name": "USA 기모 후드티",
+      "url": "https://story.kakao.com/devain515/DKsTUU6i2RA",
+      "posted_at": "2026-11-26T23:30:00+09:00",
+      "first_seen": "2026-12-01T22:03:47.053Z",
+      "updated_at": "2026-12-01T22:03:47.053Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:F1hsoD7i2RA",
+      "brand": "Laine",
+      "name": "USA 기모 후드집업",
+      "url": "https://story.kakao.com/devain515/F1hsoD7i2RA",
+      "posted_at": "2026-11-26T23:30:00+09:00",
+      "first_seen": "2026-12-01T22:03:47.053Z",
+      "updated_at": "2026-12-01T22:03:47.053Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:0IpVGf2I1q0",
+      "brand": "Laine",
+      "name": "USA 기모 리얼와이드팬츠",
+      "url": "https://story.kakao.com/devain515/0IpVGf2I1q0",
+      "posted_at": "2026-11-26T23:29:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:1I6hevzHzQ9",
+      "brand": "Laine",
+      "name": "USA 기모 세미와이드팬츠",
+      "url": "https://story.kakao.com/devain515/1I6hevzHzQ9",
+      "posted_at": "2026-11-26T23:29:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:3Cqwaq1hzQ9",
+      "brand": "Laine",
+      "name": "USA 기모 리얼와이드팬츠",
+      "url": "https://story.kakao.com/devain515/3Cqwaq1hzQ9",
+      "posted_at": "2026-11-26T23:29:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:9U0HaC4I1q0",
+      "brand": "Laine",
+      "name": "USA 기모 맨투맨",
+      "url": "https://story.kakao.com/devain515/9U0HaC4I1q0",
+      "posted_at": "2026-11-26T23:29:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:bD3dsL1h1q0",
+      "brand": "Laine",
+      "name": "USA 기모 세미와이드팬츠",
+      "url": "https://story.kakao.com/devain515/bD3dsL1h1q0",
+      "posted_at": "2026-11-26T23:29:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:cYm8zP4I1q0",
+      "brand": "Laine",
+      "name": "USA 기모 맨투맨",
+      "url": "https://story.kakao.com/devain515/cYm8zP4I1q0",
+      "posted_at": "2026-11-26T23:29:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:ETYwf82I2RA",
+      "brand": "Laine",
+      "name": "USA 기모 세미와이드팬츠",
+      "url": "https://story.kakao.com/devain515/ETYwf82I2RA",
+      "posted_at": "2026-11-26T23:29:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:HIjjzL5J3ra",
+      "brand": "Laine",
+      "name": "USA 기모 맨투맨",
+      "url": "https://story.kakao.com/devain515/HIjjzL5J3ra",
+      "posted_at": "2026-11-26T23:29:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:HJIsu85J3ra",
+      "brand": "Laine",
+      "name": "USA 기모 리얼와이드팬츠",
+      "url": "https://story.kakao.com/devain515/HJIsu85J3ra",
+      "posted_at": "2026-11-26T23:29:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Logan:DgHpLTkEqjQ",
+      "brand": "Logan",
+      "name": "호프 기모 나염 후드티",
+      "url": "https://www.instagram.com/logan_bin/p/DgHpLTkEqjQ/",
+      "posted_at": "2026-11-24T09:33:50.000Z",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Logan:DgHpIT-ErIk",
+      "brand": "Logan",
+      "name": "호프 기모 나염 후드티",
+      "url": "https://www.instagram.com/logan_bin/p/DgHpIT-ErIk/",
+      "posted_at": "2026-11-24T09:33:26.000Z",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Logan:DgHpEkjkoLD",
+      "brand": "Logan",
+      "name": "호프 기모 나염 후드티",
+      "url": "https://www.instagram.com/logan_bin/p/DgHpEkjkoLD/",
+      "posted_at": "2026-11-24T09:32:56.000Z",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:8FSqc1kewQ9",
+      "brand": "Laine",
+      "name": "YKK 플리스 와이드팬츠",
+      "url": "https://story.kakao.com/devain515/8FSqc1kewQ9",
+      "posted_at": "2026-11-23T04:36:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:f9KapLkfxRA",
+      "brand": "Laine",
+      "name": "YKK 플리스 와이드팬츠",
+      "url": "https://story.kakao.com/devain515/f9KapLkfxRA",
+      "posted_at": "2026-11-23T04:35:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:HGanrkjGYra",
+      "brand": "Laine",
+      "name": "YKK 플리스 와이드팬츠",
+      "url": "https://story.kakao.com/devain515/HGanrkjGYra",
+      "posted_at": "2026-11-23T04:35:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Logan:Df6m2X7gYsd",
+      "brand": "Logan",
+      "name": "투어 코위찬",
+      "url": "https://www.instagram.com/logan_bin/p/Df6m2X7gYsd/",
+      "posted_at": "2026-11-19T08:03:23.000Z",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Logan:Df6mwG7gYDs",
+      "brand": "Logan",
+      "name": "투어 코위찬",
+      "url": "https://www.instagram.com/logan_bin/p/Df6mwG7gYDs/",
+      "posted_at": "2026-11-19T08:02:32.000Z",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Logan:Df6mr7-gc-w",
+      "brand": "Logan",
+      "name": "투어 코위찬",
+      "url": "https://www.instagram.com/logan_bin/p/Df6mr7-gc-w/",
+      "posted_at": "2026-11-19T08:01:58.000Z",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Logan:DfmLKQegcZm",
+      "brand": "Logan",
+      "name": "크롭 하찌 반폴라",
+      "url": "https://www.instagram.com/logan_bin/p/DfmLKQegcZm/",
+      "posted_at": "2026-11-11T09:36:38.000Z",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Logan:DfmLHrYAb5q",
+      "brand": "Logan",
+      "name": "크롭 하찌 반폴라",
+      "url": "https://www.instagram.com/logan_bin/p/DfmLHrYAb5q/",
+      "posted_at": "2026-11-11T09:36:17.000Z",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Logan:DfmLEaGAaGj",
+      "brand": "Logan",
+      "name": "크롭 하찌 반폴라",
+      "url": "https://www.instagram.com/logan_bin/p/DfmLEaGAaGj/",
+      "posted_at": "2026-11-11T09:35:50.000Z",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Logan:DfmJ3aeAWlr",
+      "brand": "Logan",
+      "name": "쿼터 헤비 와플 집업",
+      "url": "https://www.instagram.com/logan_bin/p/DfmJ3aeAWlr/",
+      "posted_at": "2026-11-11T09:25:24.000Z",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Logan:DfmJz5Mgeot",
+      "brand": "Logan",
+      "name": "쿼터 헤비 와플 집업",
+      "url": "https://www.instagram.com/logan_bin/p/DfmJz5Mgeot/",
+      "posted_at": "2026-11-11T09:24:50.000Z",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Logan:DfmJw68ARRg",
+      "brand": "Logan",
+      "name": "쿼터 헤비 와플 집업",
+      "url": "https://www.instagram.com/logan_bin/p/DfmJw68ARRg/",
+      "posted_at": "2026-11-11T09:24:26.000Z",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:BEhTgeAdiq0",
+      "brand": "Laine",
+      "name": "립 세미크롭 긴팔티",
+      "url": "https://story.kakao.com/devain515/BEhTgeAdiq0",
+      "posted_at": "2026-11-05T02:55:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:fSx69H9EJRA",
+      "brand": "Laine",
+      "name": "립 세미크롭 긴팔티",
+      "url": "https://story.kakao.com/devain515/fSx69H9EJRA",
+      "posted_at": "2026-11-05T02:55:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:DAero87EJRA",
+      "brand": "Laine",
+      "name": "립 세미크롭 긴팔티",
+      "url": "https://story.kakao.com/devain515/DAero87EJRA",
+      "posted_at": "2026-11-05T02:54:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:aZD68xqDiq0",
+      "brand": "Laine",
+      "name": "세미크롭 메리노울니트",
+      "url": "https://story.kakao.com/devain515/aZD68xqDiq0",
+      "posted_at": "2026-11-05T02:49:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:8VNPLhQcIQ9",
+      "brand": "Laine",
+      "name": "세미크롭 메리노울니트",
+      "url": "https://story.kakao.com/devain515/8VNPLhQcIQ9",
+      "posted_at": "2026-11-05T02:48:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:c5XhSxQDiq0",
+      "brand": "Laine",
+      "name": "세미크롭 메리노울니트",
+      "url": "https://story.kakao.com/devain515/c5XhSxQDiq0",
+      "posted_at": "2026-11-05T02:48:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:9Ma2xmmDiq0",
+      "brand": "Laine",
+      "name": "울리치 발마칸코트",
+      "url": "https://story.kakao.com/devain515/9Ma2xmmDiq0",
+      "posted_at": "2026-11-05T02:47:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:f9OkqyOdJRA",
+      "brand": "Laine",
+      "name": "울리치 발마칸코트",
+      "url": "https://story.kakao.com/devain515/f9OkqyOdJRA",
+      "posted_at": "2026-11-05T02:47:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:aWeABjlDiq0",
+      "brand": "Laine",
+      "name": "울리치 발마칸코트",
+      "url": "https://story.kakao.com/devain515/aWeABjlDiq0",
+      "posted_at": "2026-11-05T02:46:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:GFHrs0bdJRA",
+      "brand": "Laine",
+      "name": "울리치 싱글코트",
+      "url": "https://story.kakao.com/devain515/GFHrs0bdJRA",
+      "posted_at": "2026-11-05T02:41:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:cUl1357Diq0",
+      "brand": "Laine",
+      "name": "울리치 싱글코트",
+      "url": "https://story.kakao.com/devain515/cUl1357Diq0",
+      "posted_at": "2026-11-05T02:40:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:iJLU2CAEjra",
+      "brand": "Laine",
+      "name": "울리치 싱글코트",
+      "url": "https://story.kakao.com/devain515/iJLU2CAEjra",
+      "posted_at": "2026-11-05T02:40:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:fHUgZNXDJRA",
+      "brand": "Laine",
+      "name": "울리치 더블코트",
+      "url": "https://story.kakao.com/devain515/fHUgZNXDJRA",
+      "posted_at": "2026-11-05T02:37:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:5ItqunuCIQ9",
+      "brand": "Laine",
+      "name": "울리치 더블코트",
+      "url": "https://story.kakao.com/devain515/5ItqunuCIQ9",
+      "posted_at": "2026-11-05T02:36:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:CBNergSciq0",
+      "brand": "Laine",
+      "name": "울리치 더블코트",
+      "url": "https://story.kakao.com/devain515/CBNergSciq0",
+      "posted_at": "2026-11-05T02:35:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:gNXn6ldGcRA",
+      "brand": "Laine",
+      "name": "워셔블 반폴라니트",
+      "url": "https://story.kakao.com/devain515/gNXn6ldGcRA",
+      "posted_at": "2026-10-28T01:52:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:gVNuqTDGcRA",
+      "brand": "Laine",
+      "name": "워셔블 반폴라니트",
+      "url": "https://story.kakao.com/devain515/gVNuqTDGcRA",
+      "posted_at": "2026-10-28T01:52:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:2NJLNtAFbQ9",
+      "brand": "Laine",
+      "name": "알파카 V넥니트",
+      "url": "https://story.kakao.com/devain515/2NJLNtAFbQ9",
+      "posted_at": "2026-10-28T01:51:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:2Q6l4NbFbQ9",
+      "brand": "Laine",
+      "name": "메리노울 하찌니트",
+      "url": "https://story.kakao.com/devain515/2Q6l4NbFbQ9",
+      "posted_at": "2026-10-28T01:51:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:cXB9qfcfCq0",
+      "brand": "Laine",
+      "name": "워셔블 반폴라니트",
+      "url": "https://story.kakao.com/devain515/cXB9qfcfCq0",
+      "posted_at": "2026-10-28T01:51:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:FBE1WuCGcRA",
+      "brand": "Laine",
+      "name": "메리노울 하찌니트",
+      "url": "https://story.kakao.com/devain515/FBE1WuCGcRA",
+      "posted_at": "2026-10-28T01:51:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:jYsAjDDgDra",
+      "brand": "Laine",
+      "name": "메리노울 하찌니트",
+      "url": "https://story.kakao.com/devain515/jYsAjDDgDra",
+      "posted_at": "2026-10-28T01:51:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:8CkyMQ8FbQ9",
+      "brand": "Laine",
+      "name": "알파카 V넥니트",
+      "url": "https://story.kakao.com/devain515/8CkyMQ8FbQ9",
+      "posted_at": "2026-10-28T01:50:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:CRVsrnAfCq0",
+      "brand": "Laine",
+      "name": "알파카 V넥니트",
+      "url": "https://story.kakao.com/devain515/CRVsrnAfCq0",
+      "posted_at": "2026-10-28T01:50:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:3BUodLrl4Q9",
+      "brand": "Laine",
+      "name": "헤비웨이트 투턱 와이드팬츠",
+      "url": "https://story.kakao.com/devain515/3BUodLrl4Q9",
+      "posted_at": "2026-10-21T23:51:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:HRZNl7sN7ra",
+      "brand": "Laine",
+      "name": "헤비웨이트 투턱 와이드팬츠",
+      "url": "https://story.kakao.com/devain515/HRZNl7sN7ra",
+      "posted_at": "2026-10-21T23:50:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:kYu5swRN7ra",
+      "brand": "Laine",
+      "name": "헤비웨이트 투턱 와이드팬츠",
+      "url": "https://story.kakao.com/devain515/kYu5swRN7ra",
+      "posted_at": "2026-10-21T23:50:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:055eOr6M5q0",
+      "brand": "Laine",
+      "name": "핸드메이드 발마칸코트",
+      "url": "https://story.kakao.com/devain515/055eOr6M5q0",
+      "posted_at": "2026-10-21T23:41:00+09:00",
+      "first_seen": "2026-12-01T22:05:54.393Z",
+      "updated_at": "2026-12-01T22:05:54.393Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:8EgUOo6l4Q9",
+      "brand": "Laine",
+      "name": "핸드메이드 발마칸코트",
+      "url": "https://story.kakao.com/devain515/8EgUOo6l4Q9",
+      "posted_at": "2026-10-21T23:41:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:dNKLek6m6RA",
+      "brand": "Laine",
+      "name": "핸드메이드 싱글코트",
+      "url": "https://story.kakao.com/devain515/dNKLek6m6RA",
+      "posted_at": "2026-10-21T23:41:00+09:00",
+      "first_seen": "2026-12-01T22:05:54.393Z",
+      "updated_at": "2026-12-01T22:05:54.393Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:dZRhbw6m6RA",
+      "brand": "Laine",
+      "name": "핸드메이드 싱글코트",
+      "url": "https://story.kakao.com/devain515/dZRhbw6m6RA",
+      "posted_at": "2026-10-21T23:41:00+09:00",
+      "first_seen": "2026-12-01T22:05:54.393Z",
+      "updated_at": "2026-12-01T22:05:54.393Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:hUg5826N7ra",
+      "brand": "Laine",
+      "name": "핸드메이드 싱글코트",
+      "url": "https://story.kakao.com/devain515/hUg5826N7ra",
+      "posted_at": "2026-10-21T23:41:00+09:00",
+      "first_seen": "2026-12-01T22:05:54.393Z",
+      "updated_at": "2026-12-01T22:05:54.393Z",
+      "change": "unchanged"
+    },
+    {
+      "id": "Laine:KHKD3C9N7ra",
+      "brand": "Laine",
+      "name": "핸드메이드 발마칸코트",
+      "url": "https://story.kakao.com/devain515/KHKD3C9N7ra",
+      "posted_at": "2026-10-21T23:41:00+09:00",
+      "first_seen": "2026-12-01T22:04:32.918Z",
+      "updated_at": "2026-12-01T22:04:32.918Z",
+      "change": "unchanged"
+    }
+  ],
+  "history": [
+    {
+      "id": "Laine:0Ax9516I1q0",
+      "brand": "Laine",
+      "name": "USA 기모 후드집업",
+      "at": "2026-12-01T22:03:47.053Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:1POPJn5hzQ9",
+      "brand": "Laine",
+      "name": "USA 기모 후드집업",
+      "at": "2026-12-01T22:03:47.053Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:5703E54hzQ9",
+      "brand": "Laine",
+      "name": "USA 기모 후드티",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:cC41vi5I1q0",
+      "brand": "Laine",
+      "name": "USA 기모 후드티",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:DKsTUU6i2RA",
+      "brand": "Laine",
+      "name": "USA 기모 후드티",
+      "at": "2026-12-01T22:03:47.053Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:F1hsoD7i2RA",
+      "brand": "Laine",
+      "name": "USA 기모 후드집업",
+      "at": "2026-12-01T22:03:47.053Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:0IpVGf2I1q0",
+      "brand": "Laine",
+      "name": "USA 기모 리얼와이드팬츠",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:1I6hevzHzQ9",
+      "brand": "Laine",
+      "name": "USA 기모 세미와이드팬츠",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:3Cqwaq1hzQ9",
+      "brand": "Laine",
+      "name": "USA 기모 리얼와이드팬츠",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:9U0HaC4I1q0",
+      "brand": "Laine",
+      "name": "USA 기모 맨투맨",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:bD3dsL1h1q0",
+      "brand": "Laine",
+      "name": "USA 기모 세미와이드팬츠",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:cYm8zP4I1q0",
+      "brand": "Laine",
+      "name": "USA 기모 맨투맨",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:ETYwf82I2RA",
+      "brand": "Laine",
+      "name": "USA 기모 세미와이드팬츠",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:HIjjzL5J3ra",
+      "brand": "Laine",
+      "name": "USA 기모 맨투맨",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:HJIsu85J3ra",
+      "brand": "Laine",
+      "name": "USA 기모 리얼와이드팬츠",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DgHpLTkEqjQ",
+      "brand": "Logan",
+      "name": "호프 기모 나염 후드티",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DgHpIT-ErIk",
+      "brand": "Logan",
+      "name": "호프 기모 나염 후드티",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DgHpEkjkoLD",
+      "brand": "Logan",
+      "name": "호프 기모 나염 후드티",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:8FSqc1kewQ9",
+      "brand": "Laine",
+      "name": "YKK 플리스 와이드팬츠",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:f9KapLkfxRA",
+      "brand": "Laine",
+      "name": "YKK 플리스 와이드팬츠",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:HGanrkjGYra",
+      "brand": "Laine",
+      "name": "YKK 플리스 와이드팬츠",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:Df6m2X7gYsd",
+      "brand": "Logan",
+      "name": "투어 코위찬",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:Df6mwG7gYDs",
+      "brand": "Logan",
+      "name": "투어 코위찬",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:Df6mr7-gc-w",
+      "brand": "Logan",
+      "name": "투어 코위찬",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DfmLKQegcZm",
+      "brand": "Logan",
+      "name": "크롭 하찌 반폴라",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DfmLHrYAb5q",
+      "brand": "Logan",
+      "name": "크롭 하찌 반폴라",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DfmLEaGAaGj",
+      "brand": "Logan",
+      "name": "크롭 하찌 반폴라",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DfmJ3aeAWlr",
+      "brand": "Logan",
+      "name": "쿼터 헤비 와플 집업",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DfmJz5Mgeot",
+      "brand": "Logan",
+      "name": "쿼터 헤비 와플 집업",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DfmJw68ARRg",
+      "brand": "Logan",
+      "name": "쿼터 헤비 와플 집업",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:BEhTgeAdiq0",
+      "brand": "Laine",
+      "name": "립 세미크롭 긴팔티",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:fSx69H9EJRA",
+      "brand": "Laine",
+      "name": "립 세미크롭 긴팔티",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:DAero87EJRA",
+      "brand": "Laine",
+      "name": "립 세미크롭 긴팔티",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:aZD68xqDiq0",
+      "brand": "Laine",
+      "name": "세미크롭 메리노울니트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:8VNPLhQcIQ9",
+      "brand": "Laine",
+      "name": "세미크롭 메리노울니트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:c5XhSxQDiq0",
+      "brand": "Laine",
+      "name": "세미크롭 메리노울니트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:9Ma2xmmDiq0",
+      "brand": "Laine",
+      "name": "울리치 발마칸코트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:f9OkqyOdJRA",
+      "brand": "Laine",
+      "name": "울리치 발마칸코트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:aWeABjlDiq0",
+      "brand": "Laine",
+      "name": "울리치 발마칸코트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:GFHrs0bdJRA",
+      "brand": "Laine",
+      "name": "울리치 싱글코트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:cUl1357Diq0",
+      "brand": "Laine",
+      "name": "울리치 싱글코트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:iJLU2CAEjra",
+      "brand": "Laine",
+      "name": "울리치 싱글코트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:fHUgZNXDJRA",
+      "brand": "Laine",
+      "name": "울리치 더블코트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:5ItqunuCIQ9",
+      "brand": "Laine",
+      "name": "울리치 더블코트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:CBNergSciq0",
+      "brand": "Laine",
+      "name": "울리치 더블코트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:gNXn6ldGcRA",
+      "brand": "Laine",
+      "name": "워셔블 반폴라니트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:gVNuqTDGcRA",
+      "brand": "Laine",
+      "name": "워셔블 반폴라니트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:2NJLNtAFbQ9",
+      "brand": "Laine",
+      "name": "알파카 V넥니트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:2Q6l4NbFbQ9",
+      "brand": "Laine",
+      "name": "메리노울 하찌니트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:cXB9qfcfCq0",
+      "brand": "Laine",
+      "name": "워셔블 반폴라니트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:FBE1WuCGcRA",
+      "brand": "Laine",
+      "name": "메리노울 하찌니트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:jYsAjDDgDra",
+      "brand": "Laine",
+      "name": "메리노울 하찌니트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:8CkyMQ8FbQ9",
+      "brand": "Laine",
+      "name": "알파카 V넥니트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:CRVsrnAfCq0",
+      "brand": "Laine",
+      "name": "알파카 V넥니트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:3BUodLrl4Q9",
+      "brand": "Laine",
+      "name": "헤비웨이트 투턱 와이드팬츠",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:HRZNl7sN7ra",
+      "brand": "Laine",
+      "name": "헤비웨이트 투턱 와이드팬츠",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:kYu5swRN7ra",
+      "brand": "Laine",
+      "name": "헤비웨이트 투턱 와이드팬츠",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:8EgUOo6l4Q9",
+      "brand": "Laine",
+      "name": "핸드메이드 발마칸코트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:KHKD3C9N7ra",
+      "brand": "Laine",
+      "name": "핸드메이드 발마칸코트",
+      "at": "2026-12-01T22:04:32.918Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:055eOr6M5q0",
+      "brand": "Laine",
+      "name": "핸드메이드 발마칸코트",
+      "at": "2026-12-01T22:05:54.393Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:dZRhbw6m6RA",
+      "brand": "Laine",
+      "name": "핸드메이드 싱글코트",
+      "at": "2026-12-01T22:05:54.393Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:dNKLek6m6RA",
+      "brand": "Laine",
+      "name": "핸드메이드 싱글코트",
+      "at": "2026-12-01T22:05:54.393Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:hUg5826N7ra",
+      "brand": "Laine",
+      "name": "핸드메이드 싱글코트",
+      "at": "2026-12-01T22:05:54.393Z",
+      "kind": "new",
+      "fields": []
+    }
+  ]
+}
