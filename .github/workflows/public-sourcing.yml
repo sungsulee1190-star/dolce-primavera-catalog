@@ -1,0 +1,60 @@
+name: 공개 소싱 목록 업데이트
+on:
+  schedule:
+    - cron: '47 23 * * *' # 매일 08:47 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+concurrency:
+  group: public-sourcing
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: 공개 필드와 변경 보존 검사
+        run: node --test scripts/update-catalog.test.cjs
+      - name: 공개 페이지 읽기용 브라우저 설치
+        run: |
+          npm install --prefix "$RUNNER_TEMP/sourcing" --no-package-lock playwright@1.56.1
+          "$RUNNER_TEMP/sourcing/node_modules/.bin/playwright" install --with-deps chromium
+          echo "NODE_PATH=$RUNNER_TEMP/sourcing/node_modules" >> "$GITHUB_ENV"
+          echo "SOURCING_DIGEST_CACHE=$RUNNER_TEMP/public-digests/digests-v1.json" >> "$GITHUB_ENV"
+      - uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/public-digests
+          key: sourcing-digests-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            sourcing-digests-v1-
+      - name: 공개 목록 확인
+        id: collect
+        run: |
+          status=0
+          node scripts/update-catalog.cjs || status=$?
+          echo "status=$status" >> "$GITHUB_OUTPUT"
+          if [ "$status" -ne 0 ] && [ "$status" -ne 2 ]; then exit "$status"; fi
+      - name: 공개 데이터만 커밋
+        run: |
+          node --test scripts/update-catalog.test.cjs
+          git add -- data/sourcing.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m '공식 소싱 상품 및 변경 상태 갱신'
+            git pull --rebase
+            git push
+          fi
+      - uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/public-digests
+          key: sourcing-digests-v1-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: 채널 실패 알림
+        if: steps.collect.outputs.status == '2'
+        run: exit 2
