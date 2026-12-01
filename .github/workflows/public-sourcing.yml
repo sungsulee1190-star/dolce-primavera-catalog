@@ -48,8 +48,12 @@ jobs:
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git commit -m '공식 소싱 상품 및 변경 상태 갱신'
-            git pull --rebase
-            git push
+            for attempt in 1 2 3; do
+              git pull --rebase
+              if git push; then break; fi
+              if [ "$attempt" -eq 3 ]; then exit 1; fi
+              sleep "$attempt"
+            done
           fi
       - uses: actions/cache/save@v4
         with:
