@@ -26,7 +26,12 @@ jobs:
       - name: 공개 페이지 읽기용 브라우저 설치
         run: |
           npm install --prefix "$RUNNER_TEMP/sourcing" --no-package-lock playwright@1.56.1
-          "$RUNNER_TEMP/sourcing/node_modules/.bin/playwright" install --with-deps chromium
+          browser=$(command -v google-chrome || true)
+          if [ -n "$browser" ] && CHROME_PATH="$browser" NODE_PATH="$RUNNER_TEMP/sourcing/node_modules" node -e 'require("playwright").chromium.launch({executablePath:process.env.CHROME_PATH,headless:true}).then(b=>b.close()).catch(()=>process.exit(1))'; then
+            echo "CHROME_PATH=$browser" >> "$GITHUB_ENV"
+          else
+            "$RUNNER_TEMP/sourcing/node_modules/.bin/playwright" install --with-deps chromium
+          fi
           echo "NODE_PATH=$RUNNER_TEMP/sourcing/node_modules" >> "$GITHUB_ENV"
           echo "SOURCING_DIGEST_CACHE=$RUNNER_TEMP/public-digests/digests-v1.json" >> "$GITHUB_ENV"
       - uses: actions/cache/restore@v4
