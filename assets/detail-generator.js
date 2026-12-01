@@ -4,6 +4,7 @@
   const form = $('maker');
   const {roles,fields,validImage,validUrl} = DPDetails;
   const photos = new Map();
+  const report = message => { $('message').textContent = message; };
   const params = new URLSearchParams(location.search);
   const source = params.get('source') || '';
   const draftKey = validUrl(source) ? 'product:' + source : 'last';

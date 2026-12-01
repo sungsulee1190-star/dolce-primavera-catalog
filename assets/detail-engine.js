@@ -6,7 +6,6 @@
   const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
   const validImage = url => /^data:image\/(jpeg|png|webp);base64,[a-z0-9+/=]+$/i.test(url);
   const validUrl = value => { try { return ['https:', 'http:'].includes(new URL(value).protocol); } catch { return false; } };
-  const report = message => { $('message').textContent = message; };
   function validate(d){
     if(!d || d.version!==1 || fields.some(k=>typeof d[k]!=='string') || required.some(k=>!d[k].trim())||!validUrl(d.source))throw Error('상품 원문과 착장 선정 기준을 모두 입력하세요.');
     if(!Array.isArray(d.photos) || d.photos.some(p=>!p || !roles.includes(p.role) || typeof p.caption!=='string' || typeof p.url!=='string' || typeof p.image!=='string'))throw Error('사진 목록 형식을 확인하세요.');
