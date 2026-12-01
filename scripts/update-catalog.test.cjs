@@ -25,3 +25,12 @@ test('실제 공개 카탈로그가 허용된 데이터 구조에 정확히 맞�
   assert.ok(actual.products.length>0);assert.equal(new Set(actual.products.map(p=>p.id)).size,actual.products.length);
   assert.ok(actual.products.every(p=>p.name&&p.url&&p.first_seen&&p.updated_at));
 });
+
+test('공식 공개 임베드는 로건 소유 상위 게시물의 상품명과 사진만 사용한다',()=>{
+ const {loganEmbedRecords}=require('./public-feeds.cjs');
+ const post={__typename:'GraphSidecar',shortcode:'CodeABC1',owner:{username:'logan_bin',is_private:false},display_url:'https://img.cdninstagram.com/v/test.jpg',taken_at_timestamp:1795512828,
+   edge_media_to_caption:{edges:[{node:{text:'2026 F/W “투어 코위찬“ 출고'}}]}, edge_sidecar_to_children:{edges:[{node:{shortcode:'ChildABC'}}]}};
+ const html=rows=>JSON.stringify({contextJSON:JSON.stringify({context:{username:'logan_bin',graphql_media:rows.map(shortcode_media=>({shortcode_media}))}})});
+ assert.deepEqual(loganEmbedRecords(html([post,{...post,owner:{username:'other',is_private:false}},{...post,owner:{username:'logan_bin',is_private:true}}])).map(x=>[x.id,x.name,x.posted_at]),[['Logan:CodeABC1','투어 코위찬','2026-11-24']]);
+ assert.deepEqual(loganEmbedRecords('<html>로그인</html>'),[]);
+});
