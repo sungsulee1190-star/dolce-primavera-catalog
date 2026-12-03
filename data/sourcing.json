@@ -1,25 +1,55 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T00:24:08.458Z",
+  "updated_at": "2026-12-03T22:20:38.908Z",
   "channels": {
     "Laine": {
       "status": "ok",
-      "checked_at": "2026-12-03T00:24:08.458Z",
-      "last_success": "2026-12-03T00:24:08.458Z",
+      "checked_at": "2026-12-03T22:20:38.908Z",
+      "last_success": "2026-12-03T22:20:38.908Z",
       "note": "공식 공개 목록을 확인했습니다.",
-      "new_count": 0,
+      "new_count": 3,
       "changed_count": 0
     },
     "Logan": {
-      "status": "ok",
-      "checked_at": "2026-12-03T00:24:08.458Z",
+      "status": "error",
+      "checked_at": "2026-12-03T22:20:38.908Z",
       "last_success": "2026-12-03T00:24:08.458Z",
-      "note": "공식 공개 목록을 확인했습니다.",
+      "note": "공개 목록을 읽지 못해 이전 결과를 유지했습니다.",
       "new_count": 0,
       "changed_count": 0
     }
   },
   "products": [
+    {
+      "id": "Laine:4B706sMQAq9",
+      "brand": "Laine",
+      "name": "세미크롭 카라니트",
+      "url": "https://story.kakao.com/devain515/4B706sMQAq9",
+      "posted_at": "2026-12-03T23:54:00+09:00",
+      "first_seen": "2026-12-03T22:20:38.908Z",
+      "updated_at": "2026-12-03T22:20:38.908Z",
+      "change": "new"
+    },
+    {
+      "id": "Laine:CGtpOBNqaR0",
+      "brand": "Laine",
+      "name": "세미크롭 카라니트",
+      "url": "https://story.kakao.com/devain515/CGtpOBNqaR0",
+      "posted_at": "2026-12-03T23:54:00+09:00",
+      "first_seen": "2026-12-03T22:20:38.908Z",
+      "updated_at": "2026-12-03T22:20:38.908Z",
+      "change": "new"
+    },
+    {
+      "id": "Laine:gYxBrMnRBrA",
+      "brand": "Laine",
+      "name": "세미크롭 카라니트",
+      "url": "https://story.kakao.com/devain515/gYxBrMnRBrA",
+      "posted_at": "2026-12-03T23:54:00+09:00",
+      "first_seen": "2026-12-03T22:20:38.908Z",
+      "updated_at": "2026-12-03T22:20:38.908Z",
+      "change": "new"
+    },
     {
       "id": "Laine:0Ax9516I1q0",
       "brand": "Laine",
@@ -1153,6 +1183,30 @@
       "brand": "Laine",
       "name": "핸드메이드 싱글코트",
       "at": "2026-12-01T22:05:54.393Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:gYxBrMnRBrA",
+      "brand": "Laine",
+      "name": "세미크롭 카라니트",
+      "at": "2026-12-03T22:20:38.908Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:CGtpOBNqaR0",
+      "brand": "Laine",
+      "name": "세미크롭 카라니트",
+      "at": "2026-12-03T22:20:38.908Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Laine:4B706sMQAq9",
+      "brand": "Laine",
+      "name": "세미크롭 카라니트",
+      "at": "2026-12-03T22:20:38.908Z",
       "kind": "new",
       "fields": []
     }
