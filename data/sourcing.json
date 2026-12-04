@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T00:20:05.941Z",
+  "updated_at": "2026-12-04T11:41:47.962Z",
   "channels": {
     "Laine": {
       "status": "ok",
-      "checked_at": "2026-12-04T00:20:05.941Z",
-      "last_success": "2026-12-04T00:20:05.941Z",
+      "checked_at": "2026-12-04T11:41:47.962Z",
+      "last_success": "2026-12-04T11:41:47.962Z",
       "note": "공식 공개 목록을 확인했습니다.",
       "new_count": 0,
       "changed_count": 0
     },
     "Logan": {
-      "status": "ok",
-      "checked_at": "2026-12-04T00:20:05.941Z",
+      "status": "error",
+      "checked_at": "2026-12-04T11:41:47.962Z",
       "last_success": "2026-12-04T00:20:05.941Z",
-      "note": "공식 공개 목록을 확인했습니다.",
+      "note": "공개 목록을 읽지 못해 이전 결과를 유지했습니다.",
       "new_count": 0,
       "changed_count": 0
     }
@@ -28,7 +28,7 @@
       "posted_at": "2026-12-03T23:54:00+09:00",
       "first_seen": "2026-12-03T22:06:45.895Z",
       "updated_at": "2026-12-03T22:20:38.908Z",
-      "change": "new"
+      "change": "unchanged"
     },
     {
       "id": "Laine:CGtpOBNqaR0",
@@ -38,7 +38,7 @@
       "posted_at": "2026-12-03T23:54:00+09:00",
       "first_seen": "2026-12-03T22:06:45.895Z",
       "updated_at": "2026-12-03T22:20:38.908Z",
-      "change": "new"
+      "change": "unchanged"
     },
     {
       "id": "Laine:gYxBrMnRBrA",
@@ -48,7 +48,7 @@
       "posted_at": "2026-12-03T23:54:00+09:00",
       "first_seen": "2026-12-03T22:06:45.895Z",
       "updated_at": "2026-12-03T22:20:38.908Z",
-      "change": "new"
+      "change": "unchanged"
     },
     {
       "id": "Laine:0Ax9516I1q0",
