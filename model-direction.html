@@ -4,33 +4,58 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>상황별 모델 촬영 기준 · 돌체프리마베라</title>
+<link rel="icon" href="assets/catalog-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/catalog.css">
 <style>
-* {box-sizing:border-box}
 html {scroll-behavior:smooth}
-body {margin:0;background:#f7f6f1;color:#22332b;font:16px/1.68 system-ui,-apple-system,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+
 main,header,footer {max-width:990px;margin:auto;padding:0 clamp(16px,4vw,40px)}
-header {padding-top:22px} main {padding-bottom:30px}
+
+header {padding-top:22px}
+ main {padding-bottom:30px}
+
 h1,h2,h3 {line-height:1.22;letter-spacing:-.045em;text-wrap:balance}
+
 h1 {font-size:clamp(32px,6vw,62px);margin:30px 0 10px}
+
 h2 {font-size:clamp(24px,4vw,36px);margin:0 0 14px}
+
 h3 {margin:0 0 10px;font-size:21px}
-section {border-top:1px solid #afb9ad;padding:27px 0 12px;margin-top:22px;scroll-margin-top:12px}
+
+section {border-top:1px solid var(--grid-line);padding:27px 0 12px;margin-top:22px;scroll-margin-top:12px}
+
 p {margin:.4em 0 .8em;max-width:66ch}
-a {color:#28533d;text-decoration-thickness:1px;text-underline-offset:3px}
-a:focus-visible,summary:focus-visible {outline:3px solid #926b35;outline-offset:4px}
+
+a {color: var(--ink);text-decoration-thickness:1px;text-underline-offset:3px}
+
 nav {display:flex;gap:7px 13px;flex-wrap:wrap}
+
 nav a {padding:3px 0}
-.cards {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,345px),1fr));gap:13px}
-article,details {background:#fffefa;border:1px solid #d3d8cd;border-radius:10px;padding:17px}
+
+.cards {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,345px),1fr));gap:var(--grid-gap);border:1px solid var(--grid-line);background:var(--grid-line)}
+
+article,details {background: var(--paper);border:1px solid var(--grid-line);padding:17px}
+
+.cards article {border:0;min-width:0}
+
 section .cards p {font-size:.95rem}
+
 dl {margin:.7em 0 0}
-dt {font-size:.82rem;font-weight:700;color:#47634e}
+
+dt {font-size:.82rem;font-weight:700;color: var(--muted)}
+
 dd {margin:0 0 .62em}
-summary {cursor:pointer;font-weight:700}
+
+summary {cursor:pointer;font-weight:600;padding:8px}
+
 details+details {margin-top:8px}
+
 details p {margin:.8em 0 0}
-small,time {color:#526153}
+
+small,time {color: var(--muted)}
+
 footer {padding-bottom:24px}
+
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
