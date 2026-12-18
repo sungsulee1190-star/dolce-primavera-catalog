@@ -1,32 +1,152 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T03:34:01.594Z",
+  "updated_at": "2026-12-18T00:20:28.316Z",
   "channels": {
     "Laine": {
-      "status": "error",
-      "checked_at": "2026-12-17T03:34:01.594Z",
-      "last_success": "2026-12-16T10:19:29.233Z",
-      "note": "공개 목록을 읽지 못해 이전 결과를 유지했습니다.",
+      "status": "ok",
+      "checked_at": "2026-12-18T00:20:28.316Z",
+      "last_success": "2026-12-18T00:20:28.316Z",
+      "note": "공식 공개 목록을 확인했습니다.",
       "new_count": 0,
       "changed_count": 0
     },
     "Logan": {
-      "status": "partial",
-      "checked_at": "2026-12-17T03:34:01.594Z",
-      "last_success": "2026-12-17T03:34:01.594Z",
-      "note": "읽을 수 있는 공개 게시물을 갱신했습니다.",
-      "new_count": 0,
+      "status": "ok",
+      "checked_at": "2026-12-18T00:20:28.316Z",
+      "last_success": "2026-12-18T00:20:28.316Z",
+      "note": "공식 공개 목록을 확인했습니다.",
+      "new_count": 12,
       "changed_count": 0
     }
   },
   "products": [
+    {
+      "id": "Logan:DhCsa2vEgjz",
+      "brand": "Logan",
+      "name": "코듀로이 uf모자",
+      "url": "https://www.instagram.com/logan_bin/p/DhCsa2vEgjz/",
+      "posted_at": "2026-12-17T07:57:21.000Z",
+      "first_seen": "2026-12-18T00:20:28.316Z",
+      "updated_at": "2026-12-18T00:20:28.316Z",
+      "change": "new"
+    },
+    {
+      "id": "Logan:DhCsX5zkpL0",
+      "brand": "Logan",
+      "name": "코듀로이 UF모자",
+      "url": "https://www.instagram.com/logan_bin/p/DhCsX5zkpL0/",
+      "posted_at": "2026-12-17T07:56:58.000Z",
+      "first_seen": "2026-12-18T00:20:28.316Z",
+      "updated_at": "2026-12-18T00:20:28.316Z",
+      "change": "new"
+    },
+    {
+      "id": "Logan:DhCsSI3kp9q",
+      "brand": "Logan",
+      "name": "모직 c로고 모자",
+      "url": "https://www.instagram.com/logan_bin/p/DhCsSI3kp9q/",
+      "posted_at": "2026-12-17T07:56:10.000Z",
+      "first_seen": "2026-12-18T00:20:28.316Z",
+      "updated_at": "2026-12-18T00:20:28.316Z",
+      "change": "new"
+    },
+    {
+      "id": "Logan:DhCsPEzkrDt",
+      "brand": "Logan",
+      "name": "모직 C로고 모자",
+      "url": "https://www.instagram.com/logan_bin/p/DhCsPEzkrDt/",
+      "posted_at": "2026-12-17T07:55:45.000Z",
+      "first_seen": "2026-12-18T00:20:28.316Z",
+      "updated_at": "2026-12-18T00:20:28.316Z",
+      "change": "new"
+    },
+    {
+      "id": "Logan:DhCsK3bkquN",
+      "brand": "Logan",
+      "name": "울 LA로고 모자",
+      "url": "https://www.instagram.com/logan_bin/p/DhCsK3bkquN/",
+      "posted_at": "2026-12-17T07:55:11.000Z",
+      "first_seen": "2026-12-18T00:20:28.316Z",
+      "updated_at": "2026-12-18T00:20:28.316Z",
+      "change": "new"
+    },
+    {
+      "id": "Logan:DhCsHpwkhCw",
+      "brand": "Logan",
+      "name": "울 LA로고 모자",
+      "url": "https://www.instagram.com/logan_bin/p/DhCsHpwkhCw/",
+      "posted_at": "2026-12-17T07:54:44.000Z",
+      "first_seen": "2026-12-18T00:20:28.316Z",
+      "updated_at": "2026-12-18T00:20:28.316Z",
+      "change": "new"
+    },
+    {
+      "id": "Logan:DhCr-qMkjPQ",
+      "brand": "Logan",
+      "name": "스텔라 모자",
+      "url": "https://www.instagram.com/logan_bin/p/DhCr-qMkjPQ/",
+      "posted_at": "2026-12-17T07:53:31.000Z",
+      "first_seen": "2026-12-18T00:20:28.316Z",
+      "updated_at": "2026-12-18T00:20:28.316Z",
+      "change": "new"
+    },
+    {
+      "id": "Logan:DhCr8AyksQ2",
+      "brand": "Logan",
+      "name": "스텔라모자",
+      "url": "https://www.instagram.com/logan_bin/p/DhCr8AyksQ2/",
+      "posted_at": "2026-12-17T07:53:09.000Z",
+      "first_seen": "2026-12-18T00:20:28.316Z",
+      "updated_at": "2026-12-18T00:20:28.316Z",
+      "change": "new"
+    },
+    {
+      "id": "Logan:DhCrs8IEomY",
+      "brand": "Logan",
+      "name": "아플리케모자",
+      "url": "https://www.instagram.com/logan_bin/p/DhCrs8IEomY/",
+      "posted_at": "2026-12-17T07:51:05.000Z",
+      "first_seen": "2026-12-18T00:20:28.316Z",
+      "updated_at": "2026-12-18T00:20:28.316Z",
+      "change": "new"
+    },
+    {
+      "id": "Logan:DhCrp0VkhtQ",
+      "brand": "Logan",
+      "name": "아플리케 모자",
+      "url": "https://www.instagram.com/logan_bin/p/DhCrp0VkhtQ/",
+      "posted_at": "2026-12-17T07:50:40.000Z",
+      "first_seen": "2026-12-18T00:20:28.316Z",
+      "updated_at": "2026-12-18T00:20:28.316Z",
+      "change": "new"
+    },
+    {
+      "id": "Logan:DhCrm1OElXn",
+      "brand": "Logan",
+      "name": "월계자수모자",
+      "url": "https://www.instagram.com/logan_bin/p/DhCrm1OElXn/",
+      "posted_at": "2026-12-17T07:50:15.000Z",
+      "first_seen": "2026-12-18T00:20:28.316Z",
+      "updated_at": "2026-12-18T00:20:28.316Z",
+      "change": "new"
+    },
+    {
+      "id": "Logan:DhCrixukqK3",
+      "brand": "Logan",
+      "name": "월계자수 모자",
+      "url": "https://www.instagram.com/logan_bin/p/DhCrixukqK3/",
+      "posted_at": "2026-12-17T07:49:42.000Z",
+      "first_seen": "2026-12-18T00:20:28.316Z",
+      "updated_at": "2026-12-18T00:20:28.316Z",
+      "change": "new"
+    },
     {
       "id": "Laine:7DWCT7iXjq9",
       "brand": "Laine",
       "name": "메리노울 반폴라니트",
       "url": "https://story.kakao.com/devain515/7DWCT7iXjq9",
       "posted_at": "2026-12-15T22:51:00+09:00",
-      "first_seen": "2026-12-16T10:19:29.233Z",
+      "first_seen": "2026-12-15T16:45:48.316Z",
       "updated_at": "2026-12-16T10:19:29.233Z",
       "change": "new"
     },
@@ -36,7 +156,7 @@
       "name": "메리노울 반폴라니트",
       "url": "https://story.kakao.com/devain515/CCt8LLJxKR0",
       "posted_at": "2026-12-15T22:51:00+09:00",
-      "first_seen": "2026-12-16T10:19:29.233Z",
+      "first_seen": "2026-12-15T16:45:48.316Z",
       "updated_at": "2026-12-16T10:19:29.233Z",
       "change": "new"
     },
@@ -46,7 +166,7 @@
       "name": "메리노울 반폴라니트",
       "url": "https://story.kakao.com/devain515/fU8wVzjYkrA",
       "posted_at": "2026-12-15T22:51:00+09:00",
-      "first_seen": "2026-12-16T10:19:29.233Z",
+      "first_seen": "2026-12-15T16:45:48.316Z",
       "updated_at": "2026-12-16T10:19:29.233Z",
       "change": "new"
     },
@@ -1244,7 +1364,7 @@
       "id": "Laine:fU8wVzjYkrA",
       "brand": "Laine",
       "name": "메리노울 반폴라니트",
-      "at": "2026-12-16T10:19:29.233Z",
+      "at": "2026-12-15T16:45:48.316Z",
       "kind": "new",
       "fields": []
     },
@@ -1252,7 +1372,7 @@
       "id": "Laine:CCt8LLJxKR0",
       "brand": "Laine",
       "name": "메리노울 반폴라니트",
-      "at": "2026-12-16T10:19:29.233Z",
+      "at": "2026-12-15T16:45:48.316Z",
       "kind": "new",
       "fields": []
     },
@@ -1260,7 +1380,103 @@
       "id": "Laine:7DWCT7iXjq9",
       "brand": "Laine",
       "name": "메리노울 반폴라니트",
-      "at": "2026-12-16T10:19:29.233Z",
+      "at": "2026-12-15T16:45:48.316Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DhCsa2vEgjz",
+      "brand": "Logan",
+      "name": "코듀로이 uf모자",
+      "at": "2026-12-18T00:20:28.316Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DhCsX5zkpL0",
+      "brand": "Logan",
+      "name": "코듀로이 UF모자",
+      "at": "2026-12-18T00:20:28.316Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DhCsSI3kp9q",
+      "brand": "Logan",
+      "name": "모직 c로고 모자",
+      "at": "2026-12-18T00:20:28.316Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DhCsPEzkrDt",
+      "brand": "Logan",
+      "name": "모직 C로고 모자",
+      "at": "2026-12-18T00:20:28.316Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DhCsK3bkquN",
+      "brand": "Logan",
+      "name": "울 LA로고 모자",
+      "at": "2026-12-18T00:20:28.316Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DhCsHpwkhCw",
+      "brand": "Logan",
+      "name": "울 LA로고 모자",
+      "at": "2026-12-18T00:20:28.316Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DhCr-qMkjPQ",
+      "brand": "Logan",
+      "name": "스텔라 모자",
+      "at": "2026-12-18T00:20:28.316Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DhCr8AyksQ2",
+      "brand": "Logan",
+      "name": "스텔라모자",
+      "at": "2026-12-18T00:20:28.316Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DhCrs8IEomY",
+      "brand": "Logan",
+      "name": "아플리케모자",
+      "at": "2026-12-18T00:20:28.316Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DhCrp0VkhtQ",
+      "brand": "Logan",
+      "name": "아플리케 모자",
+      "at": "2026-12-18T00:20:28.316Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DhCrm1OElXn",
+      "brand": "Logan",
+      "name": "월계자수모자",
+      "at": "2026-12-18T00:20:28.316Z",
+      "kind": "new",
+      "fields": []
+    },
+    {
+      "id": "Logan:DhCrixukqK3",
+      "brand": "Logan",
+      "name": "월계자수 모자",
+      "at": "2026-12-18T00:20:28.316Z",
       "kind": "new",
       "fields": []
     }
