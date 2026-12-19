@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T02:46:44.494Z",
+  "updated_at": "2026-12-19T00:18:05.104Z",
   "channels": {
     "Laine": {
       "status": "ok",
-      "checked_at": "2026-12-18T02:46:44.494Z",
-      "last_success": "2026-12-18T02:46:44.494Z",
+      "checked_at": "2026-12-19T00:18:05.104Z",
+      "last_success": "2026-12-19T00:18:05.104Z",
       "note": "공식 공개 목록을 확인했습니다.",
       "new_count": 0,
       "changed_count": 0
     },
     "Logan": {
-      "status": "error",
-      "checked_at": "2026-12-18T02:46:44.494Z",
-      "last_success": "2026-12-18T00:20:28.316Z",
-      "note": "공개 목록을 읽지 못해 이전 결과를 유지했습니다.",
+      "status": "ok",
+      "checked_at": "2026-12-19T00:18:05.104Z",
+      "last_success": "2026-12-19T00:18:05.104Z",
+      "note": "공식 공개 목록을 확인했습니다.",
       "new_count": 0,
       "changed_count": 0
     }
@@ -28,7 +28,7 @@
       "posted_at": "2026-12-17T07:57:21.000Z",
       "first_seen": "2026-12-18T00:20:28.316Z",
       "updated_at": "2026-12-18T00:20:28.316Z",
-      "change": "new"
+      "change": "unchanged"
     },
     {
       "id": "Logan:DhCsX5zkpL0",
@@ -38,7 +38,7 @@
       "posted_at": "2026-12-17T07:56:58.000Z",
       "first_seen": "2026-12-18T00:20:28.316Z",
       "updated_at": "2026-12-18T00:20:28.316Z",
-      "change": "new"
+      "change": "unchanged"
     },
     {
       "id": "Logan:DhCsSI3kp9q",
@@ -48,7 +48,7 @@
       "posted_at": "2026-12-17T07:56:10.000Z",
       "first_seen": "2026-12-18T00:20:28.316Z",
       "updated_at": "2026-12-18T00:20:28.316Z",
-      "change": "new"
+      "change": "unchanged"
     },
     {
       "id": "Logan:DhCsPEzkrDt",
@@ -58,7 +58,7 @@
       "posted_at": "2026-12-17T07:55:45.000Z",
       "first_seen": "2026-12-18T00:20:28.316Z",
       "updated_at": "2026-12-18T00:20:28.316Z",
-      "change": "new"
+      "change": "unchanged"
     },
     {
       "id": "Logan:DhCsK3bkquN",
@@ -68,7 +68,7 @@
       "posted_at": "2026-12-17T07:55:11.000Z",
       "first_seen": "2026-12-18T00:20:28.316Z",
       "updated_at": "2026-12-18T00:20:28.316Z",
-      "change": "new"
+      "change": "unchanged"
     },
     {
       "id": "Logan:DhCsHpwkhCw",
@@ -78,7 +78,7 @@
       "posted_at": "2026-12-17T07:54:44.000Z",
       "first_seen": "2026-12-18T00:20:28.316Z",
       "updated_at": "2026-12-18T00:20:28.316Z",
-      "change": "new"
+      "change": "unchanged"
     },
     {
       "id": "Logan:DhCr-qMkjPQ",
@@ -88,7 +88,7 @@
       "posted_at": "2026-12-17T07:53:31.000Z",
       "first_seen": "2026-12-18T00:20:28.316Z",
       "updated_at": "2026-12-18T00:20:28.316Z",
-      "change": "new"
+      "change": "unchanged"
     },
     {
       "id": "Logan:DhCr8AyksQ2",
@@ -98,7 +98,7 @@
       "posted_at": "2026-12-17T07:53:09.000Z",
       "first_seen": "2026-12-18T00:20:28.316Z",
       "updated_at": "2026-12-18T00:20:28.316Z",
-      "change": "new"
+      "change": "unchanged"
     },
     {
       "id": "Logan:DhCrs8IEomY",
@@ -108,7 +108,7 @@
       "posted_at": "2026-12-17T07:51:05.000Z",
       "first_seen": "2026-12-18T00:20:28.316Z",
       "updated_at": "2026-12-18T00:20:28.316Z",
-      "change": "new"
+      "change": "unchanged"
     },
     {
       "id": "Logan:DhCrp0VkhtQ",
@@ -118,7 +118,7 @@
       "posted_at": "2026-12-17T07:50:40.000Z",
       "first_seen": "2026-12-18T00:20:28.316Z",
       "updated_at": "2026-12-18T00:20:28.316Z",
-      "change": "new"
+      "change": "unchanged"
     },
     {
       "id": "Logan:DhCrm1OElXn",
@@ -128,7 +128,7 @@
       "posted_at": "2026-12-17T07:50:15.000Z",
       "first_seen": "2026-12-18T00:20:28.316Z",
       "updated_at": "2026-12-18T00:20:28.316Z",
-      "change": "new"
+      "change": "unchanged"
     },
     {
       "id": "Logan:DhCrixukqK3",
@@ -138,7 +138,7 @@
       "posted_at": "2026-12-17T07:49:42.000Z",
       "first_seen": "2026-12-18T00:20:28.316Z",
       "updated_at": "2026-12-18T00:20:28.316Z",
-      "change": "new"
+      "change": "unchanged"
     },
     {
       "id": "Laine:7DWCT7iXjq9",
