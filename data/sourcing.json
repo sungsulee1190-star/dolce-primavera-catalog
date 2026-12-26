@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T03:25:26.898Z",
+  "updated_at": "2026-12-26T03:25:08.064Z",
   "channels": {
     "Laine": {
-      "status": "error",
-      "checked_at": "2026-12-25T03:25:26.898Z",
-      "last_success": "2026-12-24T03:44:05.088Z",
-      "note": "공개 목록을 읽지 못해 이전 결과를 유지했습니다.",
+      "status": "ok",
+      "checked_at": "2026-12-26T03:25:08.064Z",
+      "last_success": "2026-12-26T03:25:08.064Z",
+      "note": "공식 공개 목록을 확인했습니다.",
       "new_count": 0,
       "changed_count": 0
     },
     "Logan": {
       "status": "error",
-      "checked_at": "2026-12-25T03:25:26.898Z",
+      "checked_at": "2026-12-26T03:25:08.064Z",
       "last_success": "2026-12-24T00:23:51.296Z",
       "note": "공개 목록을 읽지 못해 이전 결과를 유지했습니다.",
       "new_count": 0,
